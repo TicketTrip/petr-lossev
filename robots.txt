@@ -1,6 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /admin.html
-Disallow: /logos/
-
-Sitemap: https://petr-lossev.netlify.app/sitemap.xml
+Sitemap: https://spontaneous-faun-d34346.netlify.app/sitemap.xml
