@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /logos/
+
+Sitemap: https://petr-lossev.netlify.app/sitemap.xml
